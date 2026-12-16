@@ -1,10 +1,10 @@
-<!-- Header Banner -->
+<!-- Animated 3D Hero (custom SVG: isometric cube, orbiting satellites, floating chips) -->
 <p align="center">
-  <img width="100%" alt="Nanu — Full-Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=6366F1,06B6D4&amp;height=210&amp;section=header&amp;text=NANU&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=34&amp;desc=Full-Stack%20Developer%20%E2%80%94%20Laravel%20Specialist&amp;descAlignY=56&amp;descSize=19&amp;animation=fadeIn">
+  <img width="100%" alt="Nanu — Full-Stack Developer" src="./assets/hero.svg">
 </p>
 
 <p align="center">
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com/?font=Manrope&amp;size=20&amp;fontWeight=600&amp;color=6366F1&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=42&amp;pause=1400&amp;lines=Full-Stack+Developer;Laravel+%7C+Livewire+%7C+Filament;Sistem+Akademik+%7C+Klinik+%7C+UMKM">
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com/?font=Manrope&amp;size=20&amp;fontWeight=600&amp;color=0891B2&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=42&amp;pause=1400&amp;lines=Full-Stack+Developer;Laravel+%7C+Livewire+%7C+Filament;Sistem+Akademik+%7C+Klinik+%7C+UMKM">
 </p>
 
 <p align="center">
@@ -104,11 +104,11 @@
 
 <table>
   <tr>
-    <td align="center" width="20%"><b><font color="#6366F1">01</font><br>Konsultasi &amp; Analisis</b><br><sub>Menggali kebutuhan, alur proses, dan aktor pengguna</sub></td>
-    <td align="center" width="20%"><b><font color="#6366F1">02</font><br>Perancangan</b><br><sub>Struktur data, hak akses, dan rancangan antarmuka</sub></td>
-    <td align="center" width="20%"><b><font color="#6366F1">03</font><br>Pengembangan</b><br><sub>Backend, panel admin, dan pengujian bertahap</sub></td>
-    <td align="center" width="20%"><b><font color="#6366F1">04</font><br>Uji Coba &amp; Pelatihan</b><br><sub>Validasi dengan pengguna &amp; pendampingan pemakaian</sub></td>
-    <td align="center" width="20%"><b><font color="#6366F1">05</font><br>Go-Live &amp; Maintenance</b><br><sub>Deployment, monitoring, dan pengembangan lanjutan</sub></td>
+    <td align="center" width="20%"><b><font color="#0D9488">01</font><br>Konsultasi &amp; Analisis</b><br><sub>Menggali kebutuhan, alur proses, dan aktor pengguna</sub></td>
+    <td align="center" width="20%"><b><font color="#0D9488">02</font><br>Perancangan</b><br><sub>Struktur data, hak akses, dan rancangan antarmuka</sub></td>
+    <td align="center" width="20%"><b><font color="#0D9488">03</font><br>Pengembangan</b><br><sub>Backend, panel admin, dan pengujian bertahap</sub></td>
+    <td align="center" width="20%"><b><font color="#0D9488">04</font><br>Uji Coba &amp; Pelatihan</b><br><sub>Validasi dengan pengguna &amp; pendampingan pemakaian</sub></td>
+    <td align="center" width="20%"><b><font color="#0D9488">05</font><br>Go-Live &amp; Maintenance</b><br><sub>Deployment, monitoring, dan pengembangan lanjutan</sub></td>
   </tr>
 </table>
 
@@ -156,14 +156,34 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nanutechsolution&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;include_all_commits=true">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nanutechsolution&amp;show_icons=true&amp;hide_border=true&amp;theme=dark&amp;include_all_commits=true">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=nanutechsolution&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;include_all_commits=true">
-    <img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=nanutechsolution&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;include_all_commits=true">
+    <img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=nanutechsolution&amp;show_icons=true&amp;hide_border=true&amp;theme=dark&amp;include_all_commits=true">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nanutechsolution&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nanutechsolution&amp;layout=compact&amp;hide_border=true&amp;theme=dark">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nanutechsolution&amp;layout=compact&amp;hide_border=true&amp;theme=default">
-    <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nanutechsolution&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight">
+    <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nanutechsolution&amp;layout=compact&amp;hide_border=true&amp;theme=dark">
+  </picture>
+</p>
+
+<p align="center"><i>Ular kontribusi memakan grid kontribusi satu per satu — digenerate otomatis tiap 12 jam.</i></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nanutechsolution/nanutechsolution/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nanutechsolution/nanutechsolution/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/nanutechsolution/nanutechsolution/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
+<p align="center"><i>Kalender kontribusi 3D — tinggi blok = jumlah aktivitas, digenerate otomatis tiap hari.</i></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-green-animate.svg">
   </picture>
 </p>
 
@@ -191,5 +211,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=6366F1,06B6D4&amp;height=90&amp;section=footer">
+  <img width="100%" alt="" src="./assets/divider.svg">
 </p>
