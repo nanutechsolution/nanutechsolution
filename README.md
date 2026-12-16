@@ -146,9 +146,19 @@
     <td>Kasir digital untuk warung, toko, dan UMKM</td>
     <td>Laravel · PHP</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/nanutechsolution/siakad-demo"><b>SIAKAD Showcase</b></a></td>
+    <td>Showcase arsitektur sistem akademik: modul, RBAC, alur data, dan ERD (kode produksi privat)</td>
+    <td>Laravel · Filament · MySQL</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nanutechsolution/nts-laravel-filament-starter"><b>NTS Starter Kit</b></a></td>
+    <td>Starter Laravel 13 + Filament 5: panel admin, RBAC 3 peran, audit log, 8 test lulus</td>
+    <td>Laravel · Filament 5.12</td>
+  </tr>
 </table>
 
-<p align="center"><sub>Sebagian sistem kampus &amp; rumah sakit dikerjakan sebagai project privat, sehingga tidak ditampilkan sebagai repo publik.</sub></p>
+<p align="center"><sub>Sebagian sistem kampus &amp; rumah sakit dikerjakan sebagai project privat. Lihat <a href="https://nanutechsolution.github.io">katalog produk lengkap</a> untuk ringkasan semua layanan.</sub></p>
 
 ---
 
@@ -199,6 +209,8 @@
   <a href="https://nanutechsolution.com"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-NANUTECHSOLUTION.COM-0969da?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
   <a href="mailto:ranusate151126@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-HUBUNGI%20SAYA-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
   <a href="https://wa.me/6287750124895"><img alt="WhatsApp" src="https://img.shields.io/badge/WHATSAPP-+62%20877%205012%204895-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ranus-ate"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-ranus--ate-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="https://nanutechsolution.github.io"><img alt="Katalog Produk" src="https://img.shields.io/badge/KATALOG-PRODUK%20%26%20LAYANAN-0E7490?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
 </p>
 
 <p align="center">
